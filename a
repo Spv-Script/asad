@@ -1,5 +1,5 @@
 pcall(function()
-    setclipboard("https://discord.gg/59XeEXRe")
+    setclipboard("https://discord.gg/rvZndRfkyX")
 end)
 
 
@@ -365,7 +365,7 @@ Percentage.TextXAlignment = Enum.TextXAlignment.Center
 -- Subtitle
 local Subtitle = Instance.new("TextLabel", LoadingSection)
 Subtitle.BackgroundTransparency = 1
-Subtitle.Text = "Support https://discord.gg/59XeEXRe"
+Subtitle.Text = "Support https://discord.gg/rvZndRfkyX"
 Subtitle.Font = Enum.Font.Gotham
 Subtitle.TextSize = 13
 Subtitle.TextColor3 = COLORS.dim
